@@ -1,0 +1,13 @@
+name: VoidAI
+version: '${version}'
+main: com.example.voidai.VoidAIPlugin
+api-version: '26.3'
+description: Gemini-powered in-game helper for VoidDrop
+
+permissions:
+  voidai.use:
+    description: Use /ai even when allow-everyone is false
+    default: op
+  voidai.admin:
+    description: Run /ai reload
+    default: op
